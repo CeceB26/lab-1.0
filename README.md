@@ -1,17 +1,100 @@
-# React + Vite
+# Lab 1.0
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+Lab 1.0 is a foundational React project built using **React + Vite**.  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The goal of this lab is to understand how a modern React application is structured, rendered, and developed using a fast build tool with hot module replacement (HMR).
+
+This project focuses on:
+
+- React component structure
+- JSX syntax
+- File organization
+- Separation of concerns
+- Development workflow using Vite
+
+---
+
+## React + Vite Setup
+
+This project uses the official **React + Vite** template.
+
+Vite provides:
+- Fast development server
+- Hot Module Replacement (HMR)
+- Optimized production builds
+- Minimal configuration
+
+Currently, two official React plugins are available for Vite:
+
+- **@vitejs/plugin-react**  
+  Uses Babel (or oxc with rolldown-vite) for Fast Refresh.
+
+- **@vitejs/plugin-react-swc**  
+  Uses SWC for Fast Refresh.
+
+These plugins enable instant updates in the browser during development without full reloads.
+
+---
 
 ## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The React Compiler is not enabled in this template due to its impact on development and build performance.
 
-## Expanding the ESLint configuration
+If needed, it can be added following the official React documentation:
+https://react.dev/learn/react-compiler/installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# lab-1.0
+---
+
+## ESLint Configuration
+
+This template includes basic ESLint rules for code consistency and quality.
+
+For production-level applications, it is recommended to:
+
+- Use TypeScript
+- Enable type-aware lint rules
+- Integrate `typescript-eslint`
+
+The official TypeScript template can be found here:
+https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts
+
+---
+
+## Architecture Decisions
+
+### 1. Component-Based Structure
+
+The application is structured using React components to separate UI sections logically.
+
+Benefits:
+- Improved readability
+- Reusable components
+- Scalable architecture
+- Clear separation of responsibilities
+
+---
+
+### 2. App.jsx as Root Component
+
+`App.jsx` serves as the main layout container.
+
+Responsibilities:
+- Renders child components
+- Defines overall structure
+- Acts as the primary UI entry point
+
+---
+
+### 3. External CSS Styling
+
+Styling is handled through external CSS files instead of inline styles.
+
+Why:
+- Cleaner JSX
+- Separation of design from logic
+- Easier global updates
+- Improved maintainability
+
+---
