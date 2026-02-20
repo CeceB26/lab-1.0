@@ -94,13 +94,18 @@ height: 50%;
   font-weight: 700;
   color: #333;
 }
-
+.employee-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 
 
 /* Big avatar on employee details page */
 .employee-avatar-large {
-  width: 150px;
-  height: 150px;
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
   overflow: hidden;
 
@@ -114,6 +119,12 @@ height: 50%;
   font-weight: 800;
 
   margin: 20px auto;           /* centers it */
+}
+.employee-avatar-large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 /* Text stack on the right */

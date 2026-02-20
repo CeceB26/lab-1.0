@@ -5,7 +5,9 @@ function EmployeePage() {
       <h2>Employee</h2>
     
     <div className="employee-details">
-        <div className="employee-avatar-large"></div>
+        <div className="employee-avatar-large">
+            <img src="https://www.w3schools.com/w3images/avatar2.png" alt="Avatar" />
+        </div>
 
         <h2 className="header">Julie Taylor</h2>
         <button className="header-back">←</button>
